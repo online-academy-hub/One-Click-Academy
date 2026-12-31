@@ -1,0 +1,27 @@
+{
+  "name": "One Click Academy | أكاديمية ون كليك",
+  "short_name": "One Click Academy",
+  "description": "منصة One Click Academy التعليمية — برامج اللغات، الحاسوب، الذكاء الاصطناعي، ونظام التحقق من الشهادات.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0D2240",
+  "theme_color": "#F26513",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
